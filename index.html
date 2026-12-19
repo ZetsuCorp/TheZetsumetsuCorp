@@ -270,6 +270,37 @@ dialog input{
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{scroll-behavior:auto!important;animation:none!important}
 }
+
+.site-links .edu-link{color:var(--cyan);font-weight:700}
+body:has(#zetsu-edu:target) .edu-link{box-shadow:0 2px var(--cyan)}
+@media(max-width:420px){.site-links{gap:6px;flex-wrap:wrap}}
+#zetsu-edu{display:none;scroll-margin-top:160px;background:radial-gradient(ellipse 65% 380px at 80% 0,#231a40,transparent);padding:44px 0 72px}
+#zetsu-edu:target{display:block}
+#zetsu-edu:target + main{display:none}
+.edu-body{max-width:940px}
+.edu-body h1{margin:10px 0 18px;font-size:clamp(42px,7vw,80px);letter-spacing:-.055em}
+.edu-body p,.edu-body li{color:#c4c4d4;max-width:78ch}
+.edu-body .eyebrow{margin-top:32px}
+.edu-back{color:var(--cyan);font-size:14px}
+.edu-stats{display:flex;flex-wrap:wrap;gap:8px 24px;color:var(--gold);font-weight:700;margin:24px 0 34px}
+.edu-body details{border-top:1px solid var(--line);padding:0 4px}
+.edu-body summary{cursor:pointer;font-size:clamp(17px,2.4vw,22px);font-weight:700;display:flex;align-items:center;gap:15px;padding:20px 0;line-height:1.25}
+.edu-body summary::-webkit-details-marker{display:none}
+.edu-body summary span{font-size:14px;color:var(--violet)}
+.edu-body summary::after{content:'+';margin-left:auto;color:var(--cyan)}
+.edu-body details[open] summary::after{content:'−'}
+.edu-body h3{color:var(--cyan);margin:16px 0 8px;font-size:17px}
+.edu-body ul,.edu-body ol{padding-left:22px}
+.edu-body li{margin:6px 0}
+.edu-body li::marker{color:var(--violet)}
+.edu-body strong{color:var(--text)}
+.edu-body table{width:100%;border-collapse:collapse;margin-bottom:20px}
+.edu-body th,.edu-body td{padding:12px 8px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.edu-body th{color:var(--gold)}
+.edu-body td{color:#c4c4d4}
+.edu-body tr>:last-child{text-align:right}
+.edu-body td strong{display:block}
+@media(max-width:600px){.edu-body{padding:0 16px}.edu-body table{font-size:13px}.edu-body th,.edu-body td{padding:10px 4px}.edu-stats{gap:6px 16px;font-size:13px}}
 </style>
 </head>
 <body>
@@ -285,12 +316,109 @@ dialog input{
       <a href="https://thezetsumetsucorp.ploy.build">Experience</a>
       <a href="https://thezetsumetsucorp.ploy.build">Build</a>
       <a href="https://thezetsumetsucorp.ploy.build">Learn</a>
+      <a class="edu-link" href="#zetsu-edu">Zetsu EDU</a>
       <a href="https://thezetsumetsucorp.ploy.build">Products</a>
     </nav>
     <a class="nav-explore" href="https://thezetsumetsucorp.ploy.build">Explore</a>
   </div>
 </header>
 
+<main id="zetsu-edu" tabindex="-1">
+  <div class="wrap edu-body">
+    <a class="edu-back" href="#">← Back to the sponsorship page</a>
+    <div class="eyebrow">Zetsu EDU™ · Program syllabus</div>
+    <h1>Live <span class="accent">Build Lab</span></h1>
+    <p>Choose an idea, build a working prototype and publish a product you own. Along the way, you’ll learn how to find an audience, evaluate commercial opportunities and launch a promotion.</p>
+    <div class="edu-stats"><span>Fully online</span><span>10 weeks</span><span>184 instructional hours</span><span>6 certificates</span></div>
+    <details open>
+      <summary><span>01</span>Program description</summary>
+      <p>In the Zetsu Live Build Lab, students develop one original project across six courses. Each course builds on the work of the previous one, from choosing tools and planning production to publishing the finished work and promoting it. Students retain ownership of their creations.</p>
+      <p>The Zetsu Structural Protocol guides how students investigate problems, test their assumptions and revise their work throughout the program.</p>
+    </details>
+    <details>
+      <summary><span>02</span>The Zetsu Structural Protocol</summary>
+      <h3>Core terms</h3>
+      <p><strong>Zetsu</strong> is the moment confusion meets the willingness to push through it. A student’s first Zetsu comes from their own unstructured, self-directed engagement with the lab. An instructor cannot assign that moment.</p>
+      <p><strong>Level</strong> describes the depth of understanding a student has developed, measured in retrospect. A student can experience many Zetsus and still be at Level 1.</p>
+      <p><strong>Zetsumetsu</strong> is a rare moment when someone’s understanding changes so completely that it reshapes how they interpret everything that follows. The Reality takes its name from this event.</p>
+      <h3>The six levels of the Ripple</h3>
+      <ol>
+        <li><strong>Confusion Creates Focus.</strong> Stay with something you don’t understand long enough to begin investigating it.</li>
+        <li><strong>Understanding Is Key, Perspective.</strong> Knowing produces sight. You begin to see how the parts of a subject fit together.</li>
+        <li><strong>Question the Outcome.</strong> Before and during an action, ask where it actually leads.</li>
+        <li><strong>Ask Why It’s Working.</strong> Investigate what produced the result. Discovering gaps can feel like losing ground even when your earlier understanding remains valid.</li>
+        <li><strong>Restart.</strong> Return to the beginning of whatever needs another pass. That may be a single component or the whole project.</li>
+        <li><strong>Perspective Is Key, Understanding.</strong> Level 2 reverses. You return with the sight you earned the first time. The protocol describes this as doubling what you can learn and the effort you can apply.</li>
+      </ol>
+      <h3>How the Ripple continues</h3>
+      <p>After Level 4 prompts a restart, Levels 5 and 6 operate alongside Levels 1–4. Each return to confusion carries the perspective of earlier passes. Reaching Level 6 completes one ripple. The next is already underway.</p>
+      <p>The levels apply across all six courses. Students earn certificates for completed work and can revisit any level as their understanding changes.</p>
+    </details>
+    <details>
+      <summary><span>03</span>Occupational and educational objectives</summary>
+      <h3>Occupational focus</h3>
+      <p>Students practice skills used in digital product development, creative project management, independent publishing, commercialization, digital marketing, advertising and creative entrepreneurship.</p>
+      <h3>By the end of the lab, students can</h3>
+      <ul>
+        <li>Identify an opportunity and prepare a project plan.</li>
+        <li>Research and select tools, resources and production methods.</li>
+        <li>Build and demonstrate a functional prototype.</li>
+        <li>Complete and publish an original product.</li>
+        <li>Compare commercial opportunities and ways to earn revenue.</li>
+        <li>Design and run a marketing campaign.</li>
+        <li>Explain what produced an outcome and revise the approach.</li>
+        <li>Apply those problem-solving skills independently to a new project.</li>
+      </ul>
+    </details>
+    <details>
+      <summary><span>04</span>Admission requirements</summary>
+      <p>The lab welcomes beginners and experienced creators. No prior professional experience or specialized technical training is required.</p>
+      <ul>
+        <li>Complete the Zetsu EDU enrollment application and identify a personal, creative, professional or entrepreneurial goal.</li>
+        <li>Demonstrate basic computer and internet skills and have access to a computer with a reliable internet connection.</li>
+        <li>Commit to the instructional hours and coursework and agree to the academic and participation policies.</li>
+      </ul>
+      <p>Bring an existing idea or develop one during the first course. Choose a project that fits the learning environment, your experience and the time available.</p>
+    </details>
+    <details>
+      <summary><span>05</span>Ten-week instructional schedule</summary>
+      <p>Students manage their time within weekly objectives. Each certificate requires completion of the course hours, coursework and milestone demonstration.</p>
+      <table aria-label="Weekly activities and instructional hours">
+        <thead><tr><th>Week</th><th>Work and milestones</th><th>Hours</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1</th><td><strong>Plan Your Path</strong>Define the goal, identify requirements, research tools and submit a development plan for approval. · Certificate 01</td><td>24</td></tr>
+          <tr><th scope="row">2</th><td><strong>Build a Prototype</strong>Set up the workspace, organize resources and build the first working components.</td><td>20</td></tr>
+          <tr><th scope="row">3</th><td><strong>Demonstrate the prototype</strong>Test the prototype against the approved plan, demonstrate it and revise it based on feedback. · Certificate 02</td><td>20</td></tr>
+          <tr><th scope="row">4</th><td><strong>Begin full production</strong>Use the approved prototype to establish the production workflow and build the first complete section.</td><td>18</td></tr>
+          <tr><th scope="row">5</th><td><strong>Integrate components</strong>Develop the remaining core features and test how they work together.</td><td>18</td></tr>
+          <tr><th scope="row">6</th><td><strong>Complete the build</strong>Finish outstanding components, evaluate the whole product and resolve defects.</td><td>18</td></tr>
+          <tr><th scope="row">7</th><td><strong>Prepare for release</strong>Check quality, refine presentation and prepare a monetization strategy.</td><td>18</td></tr>
+          <tr><th scope="row">8</th><td><strong>Publish the product</strong>Finalize the release, prepare distribution materials and publish the finished work. · Certificate 03</td><td>18</td></tr>
+          <tr><th scope="row">9</th><td><strong>Compare options and plan outreach</strong>Compare publishing, distribution and independent opportunities (6 hours, Certificate 04). Identify audiences and draft an advertising strategy (9 hours).</td><td>15</td></tr>
+          <tr><th scope="row">10</th><td><strong>Launch the promotion</strong>Finish a repeatable marketing plan (5 hours, Certificate 05). Activate the channels, run the campaign and demonstrate the process (10 hours, Certificate 06).</td><td>15</td></tr>
+        </tbody>
+        <tfoot><tr><th colspan="2">Total instructional hours</th><th>184</th></tr></tfoot>
+      </table>
+    </details>
+    <details>
+      <summary><span>06</span>Tuition and payment structure</summary>
+      <p>Proposed tuition of <strong>$1,750 per term</strong> covers all 184 instructional hours, six courses, assessments and earned certificates.</p>
+      <table aria-label="Proposed tuition payment options">
+        <thead><tr><th>Payment option</th><th>Per payment</th><th>Total</th></tr></thead>
+        <tbody>
+          <tr><td>Pay in full</td><td>$1,750</td><td>$1,750</td></tr>
+          <tr><td>2 installments</td><td>$875</td><td>$1,750</td></tr>
+          <tr><td>5 payments every two weeks</td><td>$350</td><td>$1,750</td></tr>
+          <tr><td>10 weekly payments</td><td>$175</td><td>$1,750</td></tr>
+        </tbody>
+      </table>
+      <h3>Financial assistance</h3>
+      <p>Use of scholarships, workforce training funds, employer benefits or other educational assistance depends on program approval, student eligibility and available funding.</p>
+      <h3>Project expenses</h3>
+      <p>Students cover project-specific costs such as optional software, materials, publishing fees and advertising.</p>
+    </details>
+  </div>
+</main>
 <main>
 
 <section class="hero" id="home">
